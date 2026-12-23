@@ -1,0 +1,4 @@
+project_id = "absen-for-all"
+
+[functions.manage-user]
+verify_jwt = false
